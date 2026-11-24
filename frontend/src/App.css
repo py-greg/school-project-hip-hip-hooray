@@ -26,10 +26,17 @@
   background-color: #ffffff;
   display: flex;
   flex-direction: column;
-  align-items: top;
-  justify-content: top;
+  align-items: center;
+  justify-content: center;
   font-size: calc(10px + 2vmin);
   color: #000000;
+}
+
+.Top-middle-align {
+  display: flex;
+  flex-direction: column;
+  align-items: top;
+  justify-content: top;
 }
 
 .loginInput {
@@ -62,4 +69,48 @@
 
 .file-table tbody tr:hover {
   background-color: #f9f9f9;
+}
+
+.upload-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.upload-input {
+  display: none;
+}
+
+.upload-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.upload-filename {
+  font-size: 14px;
+  color: #374151;
+}
+
+.clear-btn {
+  background-color: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background-color: #d1d5db;
 }
