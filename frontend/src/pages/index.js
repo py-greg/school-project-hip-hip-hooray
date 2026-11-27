@@ -20,6 +20,9 @@ function Home() {
   return (
     <header className="Top-header">
       <img src={logo} className="App-logo" alt="logo" />
+
+      <br></br>
+      <h1>Upload File:</h1>
       <div className="upload-row">
         <label htmlFor="file" className="upload-btn">
           Choose file
@@ -40,6 +43,8 @@ function Home() {
           onChange={handleChange}
         />
       </div>
+      <br></br>
+      <a href="/downloaded" className="upload-btn"> Upload </a>
     </header>
   );
 }
