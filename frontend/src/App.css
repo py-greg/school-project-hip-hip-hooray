@@ -90,6 +90,10 @@
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
+  max-height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .upload-btn:hover {
@@ -113,4 +117,9 @@
 
 .clear-btn:hover {
   background-color: #d1d5db;
+}
+
+.QR-code {
+  height: 200px;
+  width: 200px;
 }
