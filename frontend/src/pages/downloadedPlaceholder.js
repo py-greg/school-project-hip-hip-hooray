@@ -2,7 +2,7 @@ import sog from "../files/sog.png";
 import { useState } from 'react';
 
 function Placeholder() {
-    const text = "test";
+    const text = "test"; // this will be the link to the file
     const [copied, setCopied] = useState(false);
     
     return (
