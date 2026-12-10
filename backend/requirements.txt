@@ -1,0 +1,2 @@
+#sqlite3 already installed
+fastapi[standard]==0.136.1 # Fastapi

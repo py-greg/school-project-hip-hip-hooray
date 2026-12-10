@@ -1,0 +1,6 @@
+.git
+storage/
+*.db
+__pycache__
+plan.md
+education/

@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  web_app: # define web app container
+    build: . # build web service from current directory
+    ports:
+      - "8080:8080" # map host port 8000 to container port 8000
+    volumes:
+      - ./storage:/app/storage # map host storage directory to container storage directory
+    environment: # set env variables
+      - DATABASE_URL=/app/storage/database.db # tell app where to look for sqlite file

@@ -1,0 +1,6 @@
+tests/
+*.db
+__pycache__
+plan.md
+storage/
+education/
