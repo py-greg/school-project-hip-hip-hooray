@@ -17,6 +17,11 @@ function Register() {
       return;
     }
 
+    if (/[^0-9A-Za-z_!@#$%^&*]/.test(enteredPassword)) {
+      setPasswordError("The password must contain only numbers, letters or special characters(!, @, #, $, %, ^, &, *)!");
+      return;
+    }
+
     setPasswordError("");
     setUsername(usernameInput.current.value);
     setPassword(enteredPassword);
